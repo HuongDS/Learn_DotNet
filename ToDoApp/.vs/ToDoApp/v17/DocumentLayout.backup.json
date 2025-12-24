@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\dotnet\\ToDoApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7ADDC-7389-4B1B-86BD-7ABD9E253006}|..\\TodoWeb.Service\\TodoWeb.Service.csproj|d:\\dotnet\\todoweb.service\\appsettingsconfigurations\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\repositories\\icourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\repositories\\courserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7ADDC-7389-4B1B-86BD-7ABD9E253006}|..\\TodoWeb.Service\\TodoWeb.Service.csproj|d:\\dotnet\\todoweb.service\\services\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\modelvalidation\\studentviewmodelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\modelvalidation\\studentviewmodelvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\modelvalidation\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\modelvalidation\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7ADDC-7389-4B1B-86BD-7ABD9E253006}|..\\TodoWeb.Service\\TodoWeb.Service.csproj|d:\\dotnet\\todoweb.service\\helpers\\hashhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A95DCE-85C0-4FD0-A028-0732661F8D6D}|..\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj|d:\\dotnet\\todoweb.service.tests\\courseservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11A95DCE-85C0-4FD0-A028-0732661F8D6D}|..\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj|d:\\dotnet\\todoweb.service.tests\\todoweb.service.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\mapperprofile\\coursemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\mapperprofile\\coursemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\entities\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\actionfilters\\cachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\actionfilters\\cachefilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\mapperprofile\\todoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\mapperprofile\\todoprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\application\\mapperprofile\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:application\\mapperprofile\\usermapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E7ADDC-7389-4B1B-86BD-7ABD9E253006}|..\\TodoWeb.Service\\TodoWeb.Service.csproj|d:\\dotnet\\todoweb.service\\services\\icourseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\iapplicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\entities\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\entities\\school.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|d:\\dotnet\\todoapp\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96535934-DD25-46E2-8184-CE01DB7CD9D2}|ToDoApp.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63B6DBA1-FA41-45AC-A65A-67F277086C18}|..\\TodoWeb.DataAccess\\TodoWeb.DataAccess.csproj|d:\\dotnet\\todoweb.dataaccess\\entities\\auditlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 158,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 355,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAcwHUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T15:03:24.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JwtSettings.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service\\AppsettingsConfigurations\\JwtSettings.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service\\AppsettingsConfigurations\\JwtSettings.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service\\AppsettingsConfigurations\\JwtSettings.cs",
+              "RelativeToolTip": "..\\TodoWeb.Service\\AppsettingsConfigurations\\JwtSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T13:46:32.773Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentViewModelValidator.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\ModelValidation\\StudentViewModelValidator.cs",
+              "RelativeDocumentMoniker": "Application\\ModelValidation\\StudentViewModelValidator.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\ModelValidation\\StudentViewModelValidator.cs",
+              "RelativeToolTip": "Application\\ModelValidation\\StudentViewModelValidator.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:12:45.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserValidator.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\ModelValidation\\UserValidator.cs",
+              "RelativeDocumentMoniker": "Application\\ModelValidation\\UserValidator.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\ModelValidation\\UserValidator.cs",
+              "RelativeToolTip": "Application\\ModelValidation\\UserValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T15:04:32.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TodoWeb.Service.Tests.csproj",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj",
+              "RelativeToolTip": "..\\TodoWeb.Service.Tests\\TodoWeb.Service.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T12:22:09.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service\\Services\\IUserService.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service\\Services\\IUserService.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service\\Services\\IUserService.cs",
+              "RelativeToolTip": "..\\TodoWeb.Service\\Services\\IUserService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:02:02.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CourseController.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "Controllers\\CourseController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T15:07:06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CacheFilter.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\ActionFilters\\CacheFilter.cs",
+              "RelativeDocumentMoniker": "Application\\ActionFilters\\CacheFilter.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\ActionFilters\\CacheFilter.cs",
+              "RelativeToolTip": "Application\\ActionFilters\\CacheFilter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T12:37:30.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TodoProfile.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\TodoProfile.cs",
+              "RelativeDocumentMoniker": "Application\\MapperProfile\\TodoProfile.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\TodoProfile.cs",
+              "RelativeToolTip": "Application\\MapperProfile\\TodoProfile.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T06:56:11.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserMapping.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\UserMapping.cs",
+              "RelativeDocumentMoniker": "Application\\MapperProfile\\UserMapping.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\UserMapping.cs",
+              "RelativeToolTip": "Application\\MapperProfile\\UserMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T06:56:14.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HashHelper.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service\\Helpers\\HashHelper.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service\\Helpers\\HashHelper.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service\\Helpers\\HashHelper.cs",
+              "RelativeToolTip": "..\\TodoWeb.Service\\Helpers\\HashHelper.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T06:16:10.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CourseMapping.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\CourseMapping.cs",
+              "RelativeDocumentMoniker": "Application\\MapperProfile\\CourseMapping.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Application\\MapperProfile\\CourseMapping.cs",
+              "RelativeToolTip": "Application\\MapperProfile\\CourseMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T06:14:00.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\IEntity.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Entities\\IEntity.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\IEntity.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Entities\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:54:15.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\Student.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Entities\\Student.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\Student.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Entities\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:52:56.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "School.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\School.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Entities\\School.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\School.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Entities\\School.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:52:49.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:48:05.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ICourseRepository.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\ICourseRepository.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Repositories\\ICourseRepository.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\ICourseRepository.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Repositories\\ICourseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T03:48:01.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T15:54:31.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T15:54:14.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-03T15:53:20.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dotnet\\ToDoApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\dotnet\\ToDoApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAACIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:49:20.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\ApplicationDbContext.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\ApplicationDbContext.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwDAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:41:18.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Program.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Program.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Program.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:41:05.397Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\IApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\IApplicationDbContext.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\IApplicationDbContext.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\IApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:41:04.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Repositories\\GenericRepository.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:20:38.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseRepository.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\CourseRepository.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Repositories\\CourseRepository.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Repositories\\CourseRepository.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Repositories\\CourseRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T15:20:32.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Entities\\Course.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\Course.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:47:08.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AuditLog.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\AuditLog.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.DataAccess\\Entities\\AuditLog.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.DataAccess\\Entities\\AuditLog.cs",
+              "RelativeToolTip": "..\\TodoWeb.DataAccess\\Entities\\AuditLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-03T14:47:06.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICourseService.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service\\Services\\ICourseService.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service\\Services\\ICourseService.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service\\Services\\ICourseService.cs",
+              "RelativeToolTip": "..\\TodoWeb.Service\\Services\\ICourseService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAswCwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T08:16:49.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CourseServiceTests.cs",
+              "DocumentMoniker": "D:\\dotnet\\TodoWeb.Service.Tests\\CourseServiceTests.cs",
+              "RelativeDocumentMoniker": "..\\TodoWeb.Service.Tests\\CourseServiceTests.cs",
+              "ToolTip": "D:\\dotnet\\TodoWeb.Service.Tests\\CourseServiceTests.cs",
+              "RelativeToolTip": "..\\TodoWeb.Service.Tests\\CourseServiceTests.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwE8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T08:13:24.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
